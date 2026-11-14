@@ -17,8 +17,8 @@ Updated November 9, 2026
 - Click any subfolders until you see the raw photos listed
 
 # Invoke Bridge to get photos from SD card
-- In Control Panel, select Photography and click Bridge Tools.
-- Choose Open Bridge (Shot Dates: Pick Year), then click Run.
+- In Control Panel, select Photography and click Open Photography Workspace.
+- In the tools window, choose Open Bridge (Shot Dates: Pick Year), then click Run.
 - Choose the year for your photos, then click OK.
 - Click 'File' at top row of your screen
 - Click 'Get Photos From Camera' - this will bring up Adobe Bridge - Photo Downloader
@@ -42,13 +42,13 @@ Updated November 9, 2026
 
 # Send the tagged photos to SanDisk
 - Make sure the Extreme SSD is connected.
-- In Control Panel, select Photography and click Bridge Tools.
+- In Control Panel, select Photography and click Open Photography Workspace.
 - Choose Send Photos to SanDisk, then click Run.
 - Check the transfer results before closing the results panel.
 - Verify that the photos are on both your MacBook and the SanDisk before formatting the camera’s SD card. Until you format the card, it holds a third copy.
 
 # Switch to SanDisk
-- In Control Panel, select Photography and click Bridge Tools.
+- In Control Panel, select Photography and click Open Photography Workspace.
 - Choose Open Bridge (Master), then click Run.
 - Go to 'Essentials' (if not already there) 
 
@@ -67,7 +67,7 @@ Updated November 9, 2026
 - Click 'Find' and wait for search to complete
 
 # Now use your new Bridge collection to rate or delete photos
-- If Bridge is closed or showing a different folder, go to Photography in Control Panel, click Bridge Tools, then choose Open Bridge (Master) and click Run.
+- If Bridge is closed or showing a different folder, go to Photography in Control Panel, click Open Photography Workspace, then choose Open Bridge (Master) and click Run.
 - Single click your new Collection (in Essentials - Collections panel)
 - Single click the first photo in the collection
 - If you want to delete this photo, then click Trash Can (in second from top row, right side)
