@@ -14,8 +14,8 @@
 - Double Click on DCIM Folder - you should see a camera name like 100NZ72 for Nikon (camera name for others) 
 - Double Click on camera name and you should see the photos on the SD card
 # Invoke Bridge to get photos from SD card 
-- Bring up Bridge from Photography Workflow Hub   
-- In upper left Computer bar, double click Extreme SSD > Backup_Files_To_Nas > Bridge_Photos > 2025 (or current yr)
+- In Control Panel, select Photography and click Open Photography Workspace.
+- In the tools window, choose Open Bridge (Shot Dates: Pick Year), click Run, then choose the year and click OK.
 - On top bar click File
 - Then click 'Get Photos from Camera'
 - Fill out form: on Select a Device, point to camera sd card like 'NIKON Z...."
