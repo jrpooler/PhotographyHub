@@ -220,52 +220,32 @@ Updated November 9, 2026
 @@ back: ../index.html
 @@ order: 30
 
-# Updated on 03/20/2026 @ 5:00 PM
+# 1. Before taking photos
+- Compare the date and time on your Nikon with the GPSMAP 67. Check the camera’s time zone and daylight saving setting. If you use the camera’s iPhone app to sync its clock, compare the clocks again afterward.
+- Turn on the Garmin outdoors and wait for it to acquire satellites. If you use a specific recording interval or accuracy setting, check it before leaving.
+- Press MENU twice and select Recording Controls. The Garmin normally starts recording once it acquires satellites. If recording is paused, start it from Recording Controls. Confirm it is recording before taking the first photo.
 
-# Prepare GPSMAP 67 -
-- Go outside where GPS can lock satellites.
-- Wait until GPS gets satellites
-- Confirm recording interval (e.g., 1s) and accuracy mode.
-- Make sure time zone and date are accurate on camera
-- Make sure Daylight Saving Time On or Off is correct
-- Run iPhone app for camera that syncs camera date/time to internet time
-- Verify time and time zone in camera matches GPS - compare clocks
+# 2. Stop and save the activity
+- After the last photo, press ENTER from a main page, select Stop, then select the Save icon.
+- Give the activity a recognizable name, such as Lake-Tahoe-2026-11-15. To verify it saved, press MENU twice and open Recorded Activities.
 
-# Record the activity
-- Start activity on GPSMAP 67.
-- Walk/drive your route; check track is recording.
-- When done taking pictures, end and SAVE the activity; give it a clear name (like: Lake-Tahoe-2025-11-3)
+# 3. Send the GPX file from iPhone to Mac
+- With the Garmin nearby, open Garmin Explore on your iPhone and let the saved activity sync.
+- Tap Saved and select the activity. If you do not see it, check the connection and wait for Explore to sync.
+- Tap Share as GPX, choose AirDrop, and select your Mac. Accept the transfer on the Mac if prompted.
 
-# Initial setup sync with iPhone (Explore App) - DONE ONLY ONCE!
-- On GPSMAP, Setup >  Bluetooth > Phone > Connect
-- On iPhone, Open Garmin Explore app (paired)
-- Activity syncs automatically to Explore > Library > Activities 
+# 4. File the GPX on the Extreme SSD
+- On the Mac, open Finder and select Downloads. Find the .gpx file and rename it with the outing name and date if needed.
+- Move the file to Extreme SSD → Backup_Files_To_NAS → GPX TrackLogs. Open that folder and confirm the file is there.
 
-# Share as GPX to MacBook AirDrop
-- Use iPhone, Explore App should be paired with Garmin Explore
-- On iPhone, invoke 'Explore' app
-- Push the red + button on bottom of display
-- Push 'Saved' at bottom of screen
-- Your route should show near the top of the screen - tap it.
-- Click red button (Share as GPX) --tap it.
-- Export as AirDrop to your nearby MacBook - click the AirDrop icon to your Mac
-- Find it in Downloads in Mac - use Finder
-- Rename the .gpx file if necessary for easy id (name and date)
+# 5. Apply the tracklog in Adobe Bridge
+- Open the Bridge collection for the outing and select the photos taken during the GPS recording.
+- Choose Tools → Geotagging → Select File. Open the GPX file from the GPX TrackLogs folder.
+- Click Start. When processing finishes, click Done.
+- In the Metadata panel, check for GPS coordinates on a photo near the start and another near the end. If coordinates are missing, compare the photo capture times with the recording period.
 
-# Move gps file from Downloads to Extreme SSD
-- Open Extreme SSD / Backup_Files_To_NAS / GPX TrackLogs 
-- Move GPX file from Downloads to GPX TrackLogs using 2 finder windows
-
-# Use GPX file to put geodetic data into appropriate Bridge Collection
-- Open Bridge
-- Select Bridge Collection pertaining to GPX Tracklog
-- Select All photos in the collection
-- Click Tools > Geotagging
-- Click Select File
-- Navigate to Extreme SSD > Backup_Files_To_NAS > GPS TrackLogs > Your Tracklog Name
-- Click the Start button in GeoTagging panel
-- When finished, click Done on Geotagging panel
-- Check the Metadata of photos for GPS values
+# First-time setup — pair the Garmin with the iPhone
+- On the GPSMAP 67, open Setup → Bluetooth → Phone → Connect. Open Garmin Explore on the iPhone and follow the pairing prompts.
 
 
 @@ title: Geodetic Converter
