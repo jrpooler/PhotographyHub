@@ -382,6 +382,13 @@ echo "[$(ts)] Writing index…"
   <h1>$TITLE</h1>
   <div class="stamp">MASTER-steps.txt last modified: $MASTER_STAMP</div>
   <div class="stamp">Last built: $STAMP</div>
+  <details style="margin:0 0 16px">
+    <summary>Open on iPhone</summary>
+    <p>Scan with your iPhone camera to open the public Photography Workflow Hub.</p>
+    <img src="assets/images/photography-hub-qr.png" width="240" height="240"
+         style="max-width:100%;height:auto" alt="QR code for the public Photography Workflow Hub">
+    <p><a href="https://jrpooler.github.io/PhotographyHub/">Open the public hub</a></p>
+  </details>
   <div id="hub-cards" class="grid">
 HTML_HEAD
 

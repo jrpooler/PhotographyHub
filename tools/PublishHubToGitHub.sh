@@ -59,6 +59,9 @@ fi
 shopt -s nullglob
 stage_files=(
   index.html
+  assets/images/photography-hub-qr.png
+  tools/BuildAllFromMaster.sh
+  tools/PublishHubToGitHub.sh
   .github/workflows/deploy-pages.yml
   docs/index.html
   docs/.nojekyll
