@@ -5,7 +5,7 @@
 @@ back: ../index.html
 @@ order: 10
 
-Updated November 9, 2026
+Updated December 12, 2026
 
 # Prepare media & target folder
 - Use your MacBook to import photos to Bridge 
