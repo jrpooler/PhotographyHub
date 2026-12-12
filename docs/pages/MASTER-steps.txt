@@ -55,7 +55,11 @@ Updated November 9, 2026
 # Now use Bridge to create a unique Collection
 - Click the New Smart Collection icon at the bottom of the Collection list
 - Fill in the NewSmartCollection panel: Specify Name of collection
-- In source, set 'Look in' to 'Bridge_Photos'
+
+- In Source, set 'Look in' as follows:
+- If all desired photos are from the same year, select the appropriate year folder (e.g., 2026). This significantly speeds up the collection process.
+- If the desired photos span more than one year, select 'Bridge_Photos'. This searches all year folders and may take considerably longer.
+
 - In Criteria, Keywords contains Keyword name (same as assigned keywords) - one or more keywords, hit +
 - If more keywords, add more keywords to criteria
 - Add in Criteria, for additional keywords, if any
